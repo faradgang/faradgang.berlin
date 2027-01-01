@@ -9,8 +9,8 @@ importers:
   .:
     dependencies:
       '@fontsource/rubik':
-        specifier: ^5.3.1
-        version: 5.3.1
+        specifier: ^6.0.0
+        version: 6.0.0
       '@splidejs/splide':
         specifier: ^4.1.4
         version: 4.1.4
@@ -388,8 +388,8 @@ packages:
     cpu: [x64]
     os: [win32]
 
-  '@fontsource/rubik@5.3.1':
-    resolution: {integrity: sha512-QU6umDA1tqXYF9ryLhGa7VzA2BIV6fsALfEICmj4B89N+x4cT9utW07gm1JE0raPl3FqPfbnrXoLUGEKNaiksA==}
+  '@fontsource/rubik@6.0.0':
+    resolution: {integrity: sha512-8JiXJNVQnO4VYMlQIf8MP6mlexm9rT6MmrKojjO+xLRTjmTAxm6xBIRrQQrWoRT7WechtWUok5NbbzMZT06FvQ==}
 
   '@img/colour@1.1.0':
     resolution: {integrity: sha512-Td76q7j57o/tLVdgS746cYARfSyxk8iEfRxewL9h4OMzYhbW4TAcppl0mT4eyqXddh6L/jwoM75mo7ixa/pCeQ==}
@@ -2132,7 +2132,7 @@ snapshots:
   '@esbuild/win32-x64@0.28.2':
     optional: true
 
-  '@fontsource/rubik@5.3.1': {}
+  '@fontsource/rubik@6.0.0': {}
 
   '@img/colour@1.1.0': {}
 
